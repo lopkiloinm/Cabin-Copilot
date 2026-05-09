@@ -1,0 +1,15 @@
+export const Spacing = {
+  stackSm: 8,
+  stackMd: 16,
+  stackLg: 24,
+  marginMobile: 16,
+  marginTablet: 32,
+  touchTargetMin: 48,
+  gutter: 16,
+  borderRadiusSm: 2,
+  borderRadius: 4,
+  borderRadiusMd: 6,
+  borderRadiusLg: 8,
+  borderRadiusXl: 12,
+  borderRadiusFull: 9999,
+};
